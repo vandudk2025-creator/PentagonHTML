@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #div1{
+            height: 500px;
+            width: 500px;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="Box">hello</div>
+    <div class="Box">hello</div>
+    <div class="Box">hello</div> -->
+
+    <div id="div1"></div>
+</body>
+</html>
+<script>
+    // const doc = document.getElementsByClassName("Box")
+
+    // for( let i = 0; i<doc.length; i++)
+    // doc[0].innerHTML="<h1>Banglore</h1>"
+    // doc[0].style.color="Red"
+    // doc[1].innerHTML="<h1>Mysore</h1"
+    // doc[1].style.color="Greeen"
+    // doc[2].innerHTML="<h1>Mandya</h1>"
+    // doc[2].style.color="Yellow"
+    // doc[i].style.border="solid  black"
+    // doc[i].style.height="50px"
+    // doc[i].style.width="50px"
+    // doc[i].style.border="50px solid black"
+    // doc[i].style.padding="10px"
+
+    const doc = document.createElement("div")
+    doc.innerHTML="<h1> Pentagon </h1>"
+
+   
+
+ const doc2 = document.getElementById("div1")
+    doc2.appendChild(doc)
+
+
+    
+
+    </script>

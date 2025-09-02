@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .outer {
+      width: 500px;
+      height: 500px;
+      border: 10px solid black;
+      margin: 50px auto;
+      position: relative; 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden; 
+    }
+    .inner {
+      width: 100px;
+      height: 100px;
+      border: 5px solid black;
+      background-color: rgb(247, 243, 7);
+      display: flex;
+      justify-content: center;
+      cursor: pointer;
+      font-weight: bold;
+      position: relative;
+      z-index: 5;
+    }
+    .moving-img {
+      width: 300px;
+      height: 300px;
+      position: absolute;
+      top: 70px;   
+      left: 0;
+      animation: moveRight 5s linear forwards;
+    }
+
+    @keyframes moveRight {
+      from {
+        left: 0;
+      }
+      to {
+        left: calc(100% - 300px); 
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="outer" id="outerBox">
+    <div id="innerBox" class="inner">Click Me to see the MAGIC</div>
+  </div>
+</body>
+</html>
+
+<script>
+    const innerBox = document.getElementById("innerBox");
+    const outer = document.getElementById("outerBox");
+
+    innerBox.addEventListener("click", () => {
+      const img = document.createElement("img");
+      img.src = "a3.jpg"; 
+      img.className = "moving-img";
+      outer.appendChild(img);
+    });
+  </script>

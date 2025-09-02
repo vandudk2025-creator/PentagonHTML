@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Call &amp; Apply</h1>
+</body>
+</html>
+<script>
+    const Person1 = {
+        Name : "Nihal",
+        age : 27,
+        lname : "Bhopal",
+        fullName : function(hobby){
+            return this.Name + this.lname + this.age + hobby
+        }
+    }
+    const Person2 = {
+        Name : "Shoaib",
+        age : 25 ,
+        lname : "Banglore"
+    }
+
+    // here we used call in this we ae passing the parametrs directly 
+    console.log(Person1.fullName.call(Person2,"Cricket"));
+
+    //here we used apply in this we are passing th eparameters in the aray
+    console.log(Person1.fullName.apply(Person2,["Cricket"]));
+
+    //here we used bind, here we are having function compare to call and apply
+    //  they having values but binding having function
+    const result = Person1.fullName.bind(Person2,"Cricket")
+        result()
+        console.log(result());
+        
+    
+    
+    
+
+
+</script>

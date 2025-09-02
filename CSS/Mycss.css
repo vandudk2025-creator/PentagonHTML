@@ -1,0 +1,23 @@
+h1{
+    color: brown;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: aqua;
+}
+h2{
+    color: blueviolet;
+}
+/* universal selector : applied to the entire website. */
+*{
+    background-color: burlywood;
+}
+ID selector: using the id for selecting the unique elements
+#A1{
+    color: pink;
+}
+#A2{
+    color: chartreuse;
+}
+#A3{
+    color: crimson;
+}

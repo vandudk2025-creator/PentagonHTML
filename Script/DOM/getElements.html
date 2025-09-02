@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DOM elements</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit distinctio laborum architecto velit! Numquam, recusandae aliquid? Rerum harum quos repellendus officiis, soluta, nisi dolore ducimus et doloremque iusto quia cumque.
+        Eveniet optio eius aperiam libero corrupti doloribus porro accusantium tenetur dolore commodi. Esse, voluptate accusamus, cupiditate earum consectetur reprehenderit optio molestiae praesentium illum quidem autem pariatur ex eaque, dolores natus?
+        At vitae reprehenderit ratione adipisci, sunt quisquam natus consectetur necessitatibus numquam voluptatem beatae dolorem illo vel soluta sed nemo eum totam culpa consequuntur voluptate minus eveniet? Neque autem nam laboriosam.
+    </p>
+    <div id="div1"> Hello Pentagon</div>
+    <center>This is the getelementbytagname selectore</center>
+    <div>Hello</div>
+    <div>Hi</div>
+    <div>Nah</div>
+</body>
+</html>
+<script>
+
+    console.log(document);
+    console.log(document.body);
+    console.log(Document.head);
+    const doc=document.getElementById("div1")
+    console.log(doc);
+    const doc1=document.getElementsByTagName("center")
+        console.log(doc1);
+        const doc2=document.getElementsByClassName("div")
+        console.log(doc2);
+
+    
+
+        // to change the content 
+    function Vandana(){
+        let a=document.getElementsById("div1")
+        a.innerHTML="here i changed the content of center tag using function"
+    }
+    Vandana()
+    
+</script>

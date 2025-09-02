@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<script>
+   fetch('https://jsonplaceholder.typicode.com/users')
+      .then((res) => res.json())
+      .then((data) => { data.map((el) => {
+
+        const doc = document.createElement("div")
+        doc.innerHTML = `<ul>
+            <li>${el.name} </li>
+            </ul>`
+            document.body.append(doc)
+        })
+      })
+
+
+</script>
